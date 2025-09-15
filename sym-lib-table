@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "LED-user")(type "KiCad")(uri "${KIPRJMOD}/LED-user.kicad_sym")(options "")(descr ""))
+  (lib (name "symbols")(type "KiCad")(uri "${KIPRJMOD}/lcsc/lib/symbol/symbols.kicad_sym")(options "")(descr ""))
+)
